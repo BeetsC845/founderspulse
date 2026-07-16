@@ -1,0 +1,32 @@
+{
+  "name": "founderpulse",
+  "version": "0.1.0",
+  "description": "A pulse check for solo founders who ship too fast to notice they're burning out. 100% local, zero dependencies, zero signup.",
+  "bin": {
+    "pulse": "bin/founderpulse.js"
+  },
+  "main": "src/index.js",
+  "type": "commonjs",
+  "license": "MIT",
+  "keywords": [
+    "indiehacker",
+    "solo-founder",
+    "burnout",
+    "productivity",
+    "cli",
+    "git",
+    "shipping",
+    "founder-health"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeetsC845/founderpulse.git"
+  },
+  "homepage": "https://github.com/BeetsC845/founderpulse#readme",
+  "bugs": {
+    "url": "https://github.com/BeetsC845/founderpulse/issues"
+  }
+}
